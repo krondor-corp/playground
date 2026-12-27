@@ -11,3 +11,11 @@ button.start { font-size: 2rem; padding: 1rem 2.5rem; background: #2a9d4b; color
 .slot[data-status="broken"] .badge { background: #c0392b; }
 .slot .error { color: #c0392b; font-family: monospace; margin: .5rem 0 0; }
 .slot .body { margin-top: .5rem; }
+.marble-scene { position: relative; height: 130px; overflow: hidden; }
+.marble-ramp { position: absolute; left: 0; top: 30px; width: 300px; height: 6px; background: #8d6e63; border-radius: 3px; transform-origin: left top; transform: rotate(18deg); }
+.marble { position: absolute; left: 0; top: 10px; width: 20px; height: 20px; border-radius: 50%; background: radial-gradient(circle at 30% 30%, #90caf9, #1565c0); }
+.marble.rolling { animation: marble-roll 2s ease-in forwards; }
+@keyframes marble-roll {
+  from { transform: translate(0, 0) rotate(0); }
+  to { transform: translate(285px, 93px) rotate(720deg); }
+}
