@@ -19,3 +19,7 @@ button.start { font-size: 2rem; padding: 1rem 2.5rem; background: #2a9d4b; color
   from { transform: translate(0, 0) rotate(0); }
   to { transform: translate(285px, 93px) rotate(720deg); }
 }
+.bulb { font-size: 3rem; filter: grayscale(1) brightness(.6); transition: filter .3s; }
+.bulb.on { filter: none; text-shadow: 0 0 .5rem #ffd400, 0 0 1.5rem #ffd400, 0 0 3rem #ff9d00; }
+.banner { margin: 1rem 0; padding: 1rem; text-align: center; font-size: 1.8rem; font-weight: bold; color: #fff; background: linear-gradient(90deg, #e67e22, #f1c40f, #2a9d4b); border-radius: .5rem; }
+.banner[hidden] { display: none; }
