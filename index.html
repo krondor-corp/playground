@@ -15,9 +15,13 @@
   <p id="log" class="log" aria-live="polite">Idle. Press Start.</p>
   <ol id="track" class="track"></ol>
 
+  <!-- Same data as data/weather.json; used when fetch() is unavailable (file://). -->
+  <script type="application/json" id="weather-fallback">{ "forecast": "sunny", "windKph": 12 }</script>
+
   <script src="machine.js"></script>
   <!-- One script per component, in chain order. Add new ones below. -->
   <script src="components/marble.js"></script>
   <script src="components/dominoes.js"></script>
+  <script src="components/weather.js"></script>
 </body>
 </html>
