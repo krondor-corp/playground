@@ -1,0 +1,13 @@
+body { font-family: system-ui, sans-serif; max-width: 40rem; margin: 2rem auto; padding: 0 1rem; }
+.controls { display: flex; gap: 1rem; align-items: center; }
+button { font-size: 1rem; padding: .5rem 1rem; cursor: pointer; }
+button.start { font-size: 2rem; padding: 1rem 2.5rem; background: #2a9d4b; color: #fff; border: 0; border-radius: .5rem; }
+.log { color: #555; }
+.track { list-style: none; padding: 0; margin: 1rem 0; border-left: 4px dashed #bbb; }
+.slot { margin: 0 0 1rem 1rem; padding: .75rem 1rem; border: 1px solid #ccc; border-radius: .5rem; }
+.slot .badge { float: right; font-size: .8rem; padding: .1rem .6rem; border-radius: 1rem; color: #fff; background: #888; }
+.slot[data-status="running"] .badge { background: #e0a000; }
+.slot[data-status="done"] .badge { background: #2a9d4b; }
+.slot[data-status="broken"] .badge { background: #c0392b; }
+.slot .error { color: #c0392b; font-family: monospace; margin: .5rem 0 0; }
+.slot .body { margin-top: .5rem; }

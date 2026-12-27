@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rube Goldberg Machine</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Rube Goldberg Machine</h1>
+  <div class="controls">
+    <button id="start" class="start">Start</button>
+    <button id="reset" class="reset">Reset</button>
+  </div>
+  <p id="log" class="log" aria-live="polite">Idle. Press Start.</p>
+  <ol id="track" class="track"></ol>
+
+  <script src="machine.js"></script>
+  <!-- One script per component, in chain order. Add new ones below. -->
+</body>
+</html>
